@@ -64,7 +64,7 @@ Outra função adicionada foi a `ST7735_DrawColumnColors`, que desenha retângul
 
 Como exemplo, uma barra de 2 × 116 pixels corresponde a 464 bytes. Antes, seu desenho exigia 232 chamadas de transmissão SPI. Com a otimização, os mesmos dados são enviados em uma única chamada, eliminando 231 chamadas adicionais.
 
-<img src="software/imagens/spi_comparacao.jpg" alt="Comparação entre as abordagens de comunicação SPI" width="600">
+<img src="software/imagens/spi_comparacao.png" alt="Comparação entre as abordagens de comunicação SPI" width="600">
 
 *Figura 7 — Comparação entre a comunicação SPI anterior e a otimizada.*
 
